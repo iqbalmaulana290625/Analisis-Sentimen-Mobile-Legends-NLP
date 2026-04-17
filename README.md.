@@ -1,0 +1,40 @@
+UTS NLP: Analisis Sentimen Ulasan Pengguna Game Mobile Legends Menggunakan Metode Bag-of-Words dan TF-IDF
+
+Tujuan utama dari proyek ini adalah menerapkan alur kerja NLP lengkap, 
+mulai dari pembersihan teks (preprocessing) hingga representasi vektor untuk memahami opini pengguna terhadap game Mobile Legends: Bang Bang. 
+Proyek ini membandingkan dua metode representasi teks utama: Bag-of-Words dan TF-IDF.
+
+Metodologi & Fitur
+Proyek ini mencakup tahapan teknis sebagai berikut:
+1. Text Preprocessing Lengkap:
+    - Cleaning: Menghapus simbol, angka, dan mengubah ke huruf kecil.
+    - Tokenization: Memecah kalimat menjadi unit kata.
+    - Stopword Removal: Menghapus kata umum yang tidak bermakna.
+    - Stemming: Mengubah kata berimbuhan menjadi kata dasar menggunakan library Sastrawi.
+2. Representasi Teks: Implementasi dan perbandingan metode Bag-of-Words dan TF-IDF.
+3. Visualisasi: Penampilan data menggunakan Word Cloud dan Distribusi Frekuensi Token.
+
+Dataset:
+https://www.kaggle.com/datasets/qoisalqorni/dataset-playstore-mobile-legend-indonesia
+
+Persyaratan Sistem
+Python 3.8+
+Library yang dibutuhkan:
+  - Sastrawi
+  - Pandas
+  - Scikit-learn
+  - Matplotlib
+  - Seaborn
+  - WordCloud
+
+Instruksi Menjalankan Proyek
+Untuk mereproduksi hasil eksperimen, ikuti langkah-langkah berikut:
+  1. Clone Repositori:
+  2. Buka Notebook: Unggah file .ipynb ke Google Colab.
+  3. Unggah Dataset: Pastikan file hasilReviews_com.mobile.legends.csv sudah diunggah ke folder session storage di Colab. 
+  4. Instalasi Library: Jalankan sel kode pertama untuk menginstal Sastrawi:
+  5. Eksekusi Sel: Jalankan semua sel kode secara berurutan dari atas ke bawah untuk melihat hasil transformasi data dan visualisasi grafik yang sudah ter-render.
+
+Nama        : Muhammad Iqbal Maulana
+NIM         : 2301020048 
+Prodi/Kelas : IF PAGI 2
